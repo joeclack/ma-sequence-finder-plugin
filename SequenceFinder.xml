@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GMA3 DataVersion="1.9.7.0">
+  <Plugin Name="Sequence Finder Clickable" Guid="59fb717a-aa6d-4018-a15e-c6bf9812ccb7" Version="1.0.0">
+    <ComponentLua Name="SequenceFinderClickable"><![CDATA[
+-- Paste the contents of SequenceFinder_Clickable.lua into this component if this XML imports empty.
+]]></ComponentLua>
+  </Plugin>
+</GMA3>
